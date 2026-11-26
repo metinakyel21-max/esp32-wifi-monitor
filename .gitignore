@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+*.bin
+*.elf
+# never commit real Wi-Fi credentials:
+firmware/src/config.h
+__pycache__/
+*.pyc
